@@ -1,1 +1,1 @@
-tasks.pop(number)
+tasks.pop(number - 1)
